@@ -1,0 +1,15 @@
+{
+  "name": "rishu-raj-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal AI & Backend Engineering Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve . -l 3000",
+    "dev": "serve . -l 3000"
+  },
+  "author": "Rishu Raj",
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
+}

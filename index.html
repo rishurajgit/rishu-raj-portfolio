@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rishu Raj – AI & Backend Engineer</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta name="description" content="Personal portfolio website of Rishu Raj, a computer science student and AI engineer who builds backend services and LLM applications with Python, FastAPI, LangGraph and RAG. Shows a portrait, an about section, a featured agent workflow, project detail pages, internships, skills, education, contact details and a resume download button. Also known as a developer resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="site"><div class="wrap">
+<header class="top">
+<a class="logo" href="#top">Rishu Raj</a>
+<nav aria-label="Main">
+<a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<button id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+</nav>
+</header>
+
+<main id="top">
+<div class="hero">
+<div>
+<h1>I build AI systems that run on solid backends.</h1>
+<p class="lead">Hi, I’m Rishu, a final-year computer science student. I work with Python, FastAPI and LLM tooling to turn agent and retrieval ideas into services that hold up in production.</p>
+<div class="cta"><a class="btn primary" href="#work">See my work</a><a class="btn" href="mailto:rajrishu.cs@gmail.com">Email me</a><a class="btn" href="assets/Rishu_Raj_Resume.pdf" download="Rishu_Raj_Resume.pdf">Download resume</a></div>
+</div>
+<div class="photo">
+<img src="assets/images/rishu-raj-portrait.jpg" alt="Portrait of Rishu Raj in a light blazer" width="380" height="475">
+<div class="badge"><b>B.Tech CSE, SRM IST</b>Graduating 2027</div>
+</div>
+</div>
+</main>
+
+<section id="about">
+<div class="wrap about" style="padding:0">
+<h2>About</h2>
+<p>I’m a final-year Computer Science student at SRM Institute of Science and Technology. I like the point where an AI model meets real engineering: APIs, databases, state, and the code review that keeps it all maintainable.</p>
+<p>This year I worked as an AI Engineering Intern at HapiVet AI, building FastAPI and PostgreSQL services and reviewing production code. I then joined Nexvia Technologies as an AI/ML intern, covering model development and deployment. Right now I’m going deeper into AI agents through the AMD AI Academy.</p>
+</div>
+</section>
+
+<section id="work">
+<div class="wrap" style="padding:0">
+<h2>Selected work</h2>
+<div class="flow-card">
+<h3>LangGraph automated SDLC workflow</h3>
+<p>A multi-agent workflow that takes a requirement and carries it through analysis, design, code, review and security validation, pausing for a human to approve before code is written.</p>
+<div class="flow" role="img" aria-label="Workflow: requirements, system design, human approval, code generation, code review, security check. Failed reviews route back to code generation.">
+<span class="node">Requirements</span><span class="link"></span>
+<span class="node">System design</span><span class="link"></span>
+<span class="node gate">Human approval</span><span class="link"></span>
+<span class="node">Code generation</span><span class="link"></span>
+<span class="node">Code review</span><span class="link"></span>
+<span class="node">Security check</span>
+</div>
+<p class="flow-note">Conditional routing sends failed reviews back to code generation. State is saved in PostgreSQL, and runs are traced in LangSmith.</p>
+<ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangSmith</li><li>Mem0</li><li>PostgreSQL</li><li>Groq LLM</li></ul>
+<!-- Replace # with your repository link -->
+<div class="cta" style="margin-top:24px"><a class="btn primary" href="#project-sdlc">Project details</a><a class="btn" href="#">GitHub</a></div>
+</div>
+
+<div class="grid">
+<article class="proj">
+<h3>PetOrbit: veterinary management with an AI chatbot</h3>
+<p>A clinic app with a FastAPI and PostgreSQL backend, role-based access for admins, vets and receptionists, and a LangGraph chatbot that calls the live API to answer questions about clinic data. Deployed on Railway.</p>
+<ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>LangGraph</li><li>Groq</li><li>Docker</li><li>Railway</li></ul>
+<a class="gh" href="#project-vet">Project details</a><a class="gh" href="https://lnkd.in/d3FceMKS">Live app</a><a class="gh" href="https://lnkd.in/d2tXQUDU">GitHub</a>
+</article>
+<article class="proj">
+<h3>RAG document assistant</h3>
+<p>Ask questions about your PDFs. The pipeline extracts text, chunks it, creates Gemini embeddings and retrieves the best passages from ChromaDB to ground each answer.</p>
+<ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>Gemini</li><li>ChromaDB</li></ul>
+<a class="gh" href="#project-rag">Project details</a><a class="gh" href="#">GitHub</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="wrap" style="padding:0">
+<h2>Experience</h2>
+<div class="job">
+<div class="when">Oct 2026 – Nov 2026<br>Remote</div>
+<div>
+<h3>AI / Machine Learning Intern</h3>
+<div class="org">Nexvia Technologies, Hyderabad</div>
+<ul>
+<li>Built data preprocessing, analysis and models in Python with NumPy, Pandas, Scikit-learn and PyTorch.</li>
+<li>Applied regression, Random Forest, K-Means and XGBoost, with evaluation and hyperparameter tuning.</li>
+<li>Explored deep learning, NLP, Transformers and generative AI, plus FastAPI model deployment and MLOps workflows.</li>
+</ul>
+</div>
+</div>
+<div class="job">
+<div class="when">Jun 2026 – Jul 2026<br>On-site</div>
+<div>
+<h3>AI Engineering Intern</h3>
+<div class="org">HapiVet AI, Hyderabad</div>
+<ul>
+<li>Developed backend services with Python, FastAPI and PostgreSQL for production applications.</li>
+<li>Designed modular REST APIs that keep backend workflows reliable and easy to maintain.</li>
+<li>Reviewed production code, flagged architectural issues and worked with engineers to improve quality.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap" style="padding:0">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>AI and LLM</dt><dd>Generative AI, RAG, AI agents, LangChain, LangGraph, prompt engineering, LLM APIs</dd>
+<dt>Backend and APIs</dt><dd>FastAPI, REST APIs, Pydantic, JWT authentication</dd>
+<dt>Languages</dt><dd>Python, JavaScript, C++, SQL, OOP</dd>
+<dt>Databases</dt><dd>PostgreSQL, SQLite, ChromaDB, SQLAlchemy</dd>
+<dt>Tools and cloud</dt><dd>Git, GitHub, Docker, Linux, Postman, Railway, Google Cloud Platform</dd>
+<dt>Data analysis</dt><dd>Data processing, cleaning and visualization</dd>
+</dl>
+</div>
+</section>
+
+<section id="education">
+<div class="wrap two" style="padding:0">
+<div>
+<h3>Education</h3>
+<p>SRM Institute of Science and Technology</p>
+<p class="m">B.Tech, Computer Science and Engineering</p>
+<p class="m">2023 – 2027 · CGPA 8.02</p>
+</div>
+<div>
+<h3>Certifications</h3>
+<ul class="cert">
+<li>NPTEL: Natural Language Processing</li>
+<li>HackerRank: Python</li>
+<li>Exploratory Data Analysis (EDA)</li>
+<li>AlgoUniversity: Graph Theory Programming Camp</li>
+<li>AMD AI Academy: AI Agents (in progress)</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap" style="padding:0">
+<h2>Let’s talk</h2>
+<p>I’m open to AI engineering and backend roles. The quickest way to reach me is email.</p>
+<div class="cta">
+<a class="btn primary" href="mailto:rajrishu.cs@gmail.com">rajrishu.cs@gmail.com</a>
+<a class="btn" href="tel:+918987194243">+91 89871 94243</a>
+<!-- Replace # with your profile links -->
+<a class="btn" href="#">GitHub</a>
+<a class="btn" href="#">LinkedIn</a>
+<a class="btn" href="assets/Rishu_Raj_Resume.pdf" download="Rishu_Raj_Resume.pdf">Download resume</a>
+</div>
+</div>
+</section>
+</div></div>
+<div id="details" class="wrap">
+<article class="detail" id="project-sdlc" hidden>
+<a class="back" href="#work">Back to all work</a>
+<h1>LangGraph automated SDLC workflow</h1>
+<p class="lead">A multi-agent AI workflow that automates the steps of the software development life cycle, from reading a requirement to validating the code that comes out.</p>
+<dl class="skills"><dt>What it does</dt><dd>Automates requirements analysis, system design, code generation, code review and security validation using cooperating AI agents.</dd><dt>How it runs</dt><dd>Stateful workflows with conditional routing and human approval checkpoints. PostgreSQL persistence keeps multi-step runs reliable.</dd><dt>How it is observed</dt><dd>Prompt-driven workflow orchestration, with LangSmith tracing to debug and improve how each agent executes.</dd><dt>Service layer</dt><dd>FastAPI exposes the workflow as a backend service.</dd></dl>
+<ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangSmith</li><li>Mem0</li><li>PostgreSQL</li><li>Groq LLM</li></ul>
+<div class="cta" style="margin-top:28px"><a class="btn primary" href="#">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
+</article>
+<article class="detail" id="project-vet" hidden>
+<a class="back" href="#work">Back to all work</a>
+<h1>PetOrbit: veterinary management with an AI chatbot</h1>
+<p class="lead">I wanted more than a frontend: a proper backend, plus an AI layer that can interact with the system. The chatbot is backend-aware, so it uses tools and talks to the API whenever a task needs application data.</p>
+<dl class="skills"><dt>What it does</dt><dd>A clinic workspace for managing pets, owners, visits and appointments, with search, filtering, pagination, sorting and soft deletion.</dd><dt>Who can do what</dt><dd>JWT authentication with role-based access for Admin, Veterinarian and Receptionist accounts. Admins register and review staff from a Users page.</dd><dt>The AI assistant</dt><dd>A chatbot built with FastAPI, LangGraph and Groq. It uses tool calling (ToolNode) to reach the deployed veterinary API over HTTP, so it answers with real clinic data, such as listing every registered pet, instead of only generating text.</dd><dt>Under the hood</dt><dd>Pydantic request validation, SQLAlchemy models on PostgreSQL, Docker containers, and a Railway deployment.</dd></dl>
+<ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>JWT</li><li>Pydantic</li><li>Docker</li><li>LangGraph</li><li>Groq</li><li>Tool calling</li><li>Railway</li></ul>
+<div class="cta" style="margin-top:28px"><a class="btn primary" href="https://lnkd.in/d3FceMKS">Open live app</a><a class="btn" href="https://lnkd.in/d2tXQUDU">GitHub</a><a class="btn" href="#work">More projects</a></div>
+<h2>Screenshots</h2>
+<div class="shots">
+<figure><img src="assets/images/petorbit-ai-assistant.jpg" alt="PetOrbit dashboard with the AI assistant open, listing all registered pets in reply to a request" loading="lazy"><figcaption>The AI assistant answering “Show all pets” with live data from the API</figcaption></figure>
+<figure><img src="assets/images/petorbit-dashboard.jpg" alt="PetOrbit dashboard showing total patients, owners, appointments and recent activity" loading="lazy"><figcaption>Dashboard with clinic totals, upcoming appointments and recent activity</figcaption></figure>
+<figure><img src="assets/images/petorbit-users.jpg" alt="PetOrbit users page with a form to register staff accounts and assign a role" loading="lazy"><figcaption>Users page where admins register staff and assign a role</figcaption></figure>
+<figure><img src="assets/images/petorbit-login.jpg" alt="PetOrbit sign-in page with the tagline Compassionate care, organised" loading="lazy"><figcaption>Sign-in page for clinic staff</figcaption></figure>
+</div>
+</article>
+<article class="detail" id="project-rag" hidden>
+<a class="back" href="#work">Back to all work</a>
+<h1>RAG-based document assistant</h1>
+<p class="lead">A question-answering system that finds the right passages in your documents and uses them to ground its answers.</p>
+<dl class="skills"><dt>What it does</dt><dd>Answers questions about PDF content through semantic retrieval, returning context-aware responses.</dd><dt>How the data flows</dt><dd>Pipelines extract PDF text, split it into chunks, generate embeddings and store them in ChromaDB for vector search.</dd><dt>How it searches</dt><dd>Gemini embeddings power semantic search, so questions match meaning rather than exact keywords.</dd><dt>Service layer</dt><dd>Python and FastAPI serve the retrieval and answering endpoints.</dd></dl>
+<ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>Gemini Embeddings</li><li>RAG</li><li>ChromaDB</li></ul>
+<div class="cta" style="margin-top:28px"><a class="btn primary" href="#">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
+</article>
+</div>
+<footer><div class="wrap">© 2026 Rishu Raj</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
