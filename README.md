@@ -88,7 +88,7 @@ SRM Institute of Science and Technology, Ghaziabad
 
 Explore my work, technical experience, projects, and professional background.
 
-- **Portfolio:** rishu-raj-portfolio.netlify.app
+- **Portfolio:** - **Portfolio:** [Visit My Portfolio](https://rishu-raj-portfolio.netlify.app/)
 - **Resume:** [View / Download Resume](assets/Rishu_Raj_Resume.pdf)
 
 ---
