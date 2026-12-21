@@ -5,7 +5,7 @@
 I build AI systems that run on solid backends: LLM agents and RAG pipelines on top of FastAPI and PostgreSQL services, with auth, validation and deployment handled properly.
 
 🌐 **Portfolio:** [rishu-raj-portfolio.netlify.app](https://rishu-raj-portfolio.netlify.app)
-💼 **LinkedIn:** [rishu-raj](https://www.linkedin.com/in/rishu-raj-548369374/)
+💼 **LinkedIn:** [rishu-raj](https://www.linkedin.com/in/rishu-raj-cs/)
 📧 **Email:** [rajrishu.cs@gmail.com](mailto:rajrishu.cs@gmail.com)
 📍 **Open to:** AI engineering and backend roles
 
