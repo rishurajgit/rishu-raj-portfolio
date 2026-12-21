@@ -1,112 +1,101 @@
-# Rishu Raj
-### AI Engineer | Backend Developer | Computer Science Undergraduate
+# Hi, I'm Rishu Raj 👋
 
-I'm a Computer Science and Engineering undergraduate passionate about building intelligent applications, scalable backend systems, and AI-powered solutions.
+**AI & Backend Engineer** · final-year B.Tech CSE student at SRM Institute of Science and Technology (graduating 2027)
 
-I enjoy working at the intersection of **Artificial Intelligence, Backend Engineering, and Agentic AI**, turning complex problems into practical software solutions.
+I build AI systems that run on solid backends: LLM agents and RAG pipelines on top of FastAPI and PostgreSQL services, with auth, validation and deployment handled properly.
 
-Currently exploring LLM-powered applications, multi-agent systems, Retrieval-Augmented Generation (RAG), and backend architecture.
-
----
-
-## Professional Experience
-
-
-**AI / Machine Learning Intern | Nexvia Technologies**
-
-*October 2026 – November 2026*
-
-- Gained hands-on experience in Python-based AI/ML development using NumPy, Pandas, Scikit-learn, and PyTorch for data preprocessing, exploratory data analysis, and model development.
-
-- Applied supervised and unsupervised machine learning algorithms, including Linear Regression, Logistic Regression, Random Forest, K-Means, and XGBoost, with model evaluation and hyperparameter tuning.
-
-- Explored Deep Learning, NLP, Transformers, and Generative AI, while gaining practical exposure to neural network development with PyTorch, ML model deployment using FastAPI, and MLOps workflows.
-
-**AI Engineering Intern | HapiVet AI**
-
-*June 2026 – August 2026*
-
-- Developed AI-powered backend services using Python and FastAPI.
-- Worked with LangChain and LangGraph to build LLM-powered application workflows.
-- Integrated PostgreSQL for backend data management.
-- Contributed to production-oriented AI application development.
+🌐 **Portfolio:** [rishu-raj-portfolio.netlify.app](https://rishu-raj-portfolio.netlify.app)
+💼 **LinkedIn:** [rishu-raj](https://www.linkedin.com/in/rishu-raj-548369374/)
+📧 **Email:** [rajrishu.cs@gmail.com](mailto:rajrishu.cs@gmail.com)
+📍 **Open to:** AI engineering and backend roles
 
 ---
 
-## Featured Projects
+## 30-second summary
 
-### 1. LangGraph Automated SDLC Workflow
-**Python | FastAPI | LangGraph | Groq | Gemini | LangSmith | Mem0**
-
-- Developed a multi-agent platform to automate stages of the Software Development Life Cycle.
-- Implemented agent workflows for user story generation, design, code generation, code review, and security review.
-- Incorporated iterative review and revision workflows to improve generated outputs.
-- Used LangSmith for observability and Mem0 for memory management.
-
-### 2. PetOrbit – Veterinary Patient Management System
-**Python | FastAPI | PostgreSQL | LangChain | REST APIs**
-
-- Built a backend system for managing veterinary operations, including pet records, owners, and visits.
-- Developed RESTful APIs for structured data management.
-- Integrated AI-powered functionality using LangChain tools.
-- Deployed the backend using Railway.
-
-### 3. RAG-Based Document Assistant
-**Python | FastAPI | LangChain | ChromaDB | Vector Embeddings**
-
-- Developed a document question-answering application using Retrieval-Augmented Generation.
-- Implemented document processing and retrieval using vector embeddings.
-- Used ChromaDB for vector storage and semantic search.
-- Built backend APIs to support context-aware document interactions.
+| | |
+| --- | --- |
+| **Focus** | LLM agents, RAG, backend APIs |
+| **Core stack** | Python, FastAPI, PostgreSQL, LangGraph, LangChain, Docker |
+| **Experience** | 2 internships in 2026 (AI/ML and AI engineering) |
+| **Shipped** | A deployed full-stack app with a tool-calling AI assistant |
+| **Education** | B.Tech CSE, SRM IST, CGPA 8.02 |
 
 ---
 
-## Technical Skills
+## Featured projects
 
-| Category | Skills |
-|---|---|
-| Programming Languages | Python, Java, C, C++, JavaScript |
-| Backend Development | FastAPI, Node.js, Express.js, REST APIs |
-| AI & Agentic AI | LangChain, LangGraph, RAG, LLMs, AI Agents |
-| AI Models & APIs | Gemini, Gemma, Groq |
-| Databases | PostgreSQL, SQLite, ChromaDB |
-| DevOps & Tools | Docker, Git, GitHub, VS Code |
-| Frontend | HTML, CSS, JavaScript, React.js, Next.js |
+### 🐾 PetOrbit: veterinary management app with an AI chatbot
+A clinic app with a real backend and an AI assistant that can act on the data. The chatbot is backend-aware: it uses tool calling to talk to the deployed API instead of only generating text.
 
----
+- **Backend:** FastAPI REST APIs, PostgreSQL, JWT authentication, CRUD for pets, owners, visits and appointments, search, filtering, pagination, sorting and soft deletion
+- **Access control:** role-based access for Admin, Veterinarian and Receptionist
+- **AI layer:** FastAPI, LangGraph for workflow orchestration, Groq for LLM inference, ToolNode tool calling over HTTP
+- **Deployed on Railway**
 
-## Education
+[Live app](https://lnkd.in/d3FceMKS) · [Backend repo](https://github.com/rishurajgit/veterinary-patient-management-api)
 
-**B.Tech – Computer Science and Engineering**
+### 🤖 LangGraph automated SDLC workflow
+A multi-agent workflow that automates requirements analysis, system design, code generation, code review and security validation.
 
-SRM Institute of Science and Technology, Ghaziabad  
-2023 – 2027
+- Stateful workflows with conditional routing and human approval checkpoints
+- PostgreSQL persistence for reliable multi-step execution
+- LangSmith tracing to debug and improve agent runs
 
----
+`Python` `FastAPI` `LangGraph` `LangSmith` `Mem0` `PostgreSQL` `Groq`
 
-## Portfolio & Resume
+[Repository](https://github.com/rishurajgit/langgraph-sdlc)
 
-Explore my work, technical experience, projects, and professional background.
+### 📄 RAG document assistant
+A document question-answering system: PDF extraction, chunking, Gemini embeddings and ChromaDB retrieval, so answers are grounded in the document's content.
 
-- **Portfolio:** - [Visit My Portfolio](https://rishu-raj-portfolio.netlify.app/)
-- **Resume:** [View / Download Resume](assets/Rishu_Raj_Resume.pdf)
+`Python` `FastAPI` `LangChain` `Gemini Embeddings` `ChromaDB`
 
----
-
-## Let's Connect
-
-I'm open to opportunities in AI Engineering, Backend Development, and Software Engineering, as well as collaborations on interesting technical projects.
-
-- **GitHub:** https://github.com/rishurajgit
-- **LinkedIn:** https://www.linkedin.com/in/rishu-raj-cs/
-- **Email:** rajrishu.cs@gmail.com
+[Repository](https://github.com/rishurajgit/multi-format-rag)
 
 ---
 
-<p align="center">
-  <i>Building intelligent solutions through code, creativity, and continuous learning.</i>
-</p>
+## Experience
 
-<p align="center">
-  © 2026 Rishu Raj
-</p>
+**AI / Machine Learning Intern** · Nexvia Technologies, Hyderabad (Remote) · Oct 2026 – Nov 2026
+- Built Python ML workflows with NumPy, Pandas, Scikit-learn and PyTorch: preprocessing, analysis, modeling and evaluation
+- Applied regression, Random Forest, K-Means and XGBoost with hyperparameter tuning
+- Explored deep learning, NLP, Transformers and generative AI, plus FastAPI model deployment and MLOps workflows
+
+**AI Engineering Intern** · HapiVet AI, Hyderabad (On-site) · Jun 2026 – Jul 2026
+- Developed backend services with Python, FastAPI and PostgreSQL for production applications
+- Designed modular REST APIs for reliable, maintainable backend workflows
+- Reviewed production code, flagged architectural issues and worked with engineers to improve quality
+
+---
+
+## Technical skills
+
+| Area | Tools |
+| --- | --- |
+| **AI / LLM** | Generative AI, RAG, AI agents, LangChain, LangGraph, prompt engineering, LLM APIs |
+| **Backend & APIs** | FastAPI, REST APIs, Pydantic, JWT authentication |
+| **Languages** | Python, JavaScript, C++, SQL, OOP |
+| **Databases** | PostgreSQL, SQLite, ChromaDB, SQLAlchemy |
+| **Tools & cloud** | Git, GitHub, Docker, Linux, Postman, Railway, Google Cloud Platform |
+| **Data** | Data processing, cleaning and visualization |
+
+---
+
+## Education and certifications
+
+**B.Tech, Computer Science and Engineering** · SRM Institute of Science and Technology · 2023 – 2027 · CGPA 8.02
+
+- [NPTEL: Natural Language Processing](https://drive.google.com/file/d/1f3Y3XaIk0Ub3jHdu0LR8954KYrwwiyOm/view?usp=drive_link)
+- [HackerRank: Python](https://drive.google.com/file/d/1gDQeTsBoaJj6x26VdrMUCyqtX13GUu9j/view?usp=drive_link)
+- [Exploratory Data Analysis (EDA)](https://drive.google.com/file/d/1uhdZ7a25kkmt4E7HQ_qB_Dh7clrPf-AL/view?usp=drive_link)
+- [AlgoUniversity: Graph Theory Programming Camp](https://drive.google.com/file/d/1DKUTzulbf1uZBCTeqvB3wfmlQpXtycos/view?usp=drive_link)
+- AMD AI Academy: AI Agents (in progress)
+
+---
+
+## Get in touch
+
+The fastest way to reach me is email: **[rajrishu.cs@gmail.com](mailto:rajrishu.cs@gmail.com)** · +91 89871 94243
+
+My resume can be downloaded from the [portfolio site](https://rishu-raj-portfolio.netlify.app).

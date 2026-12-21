@@ -8,7 +8,7 @@
 <meta name="description" content="Personal portfolio website of Rishu Raj, a computer science student and AI engineer who builds backend services and LLM applications with Python, FastAPI, LangGraph and RAG. Shows a portrait, an about section, a featured agent workflow, project detail pages, internships, skills, education, contact details and a resume download button. Also known as a developer resume site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -17,14 +17,15 @@
 <a class="logo" href="#top">Rishu Raj</a>
 <nav aria-label="Main">
 <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-<button id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+<a href="https://github.com/rishurajgit" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/rishu-raj-548369374/" target="_blank" rel="noopener noreferrer">LinkedIn</a><button id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
 </nav>
 </header>
 
 <main id="top">
 <div class="hero">
 <div>
-<h1>I build AI systems that run on solid backends.</h1>
+<p class="pill"><span class="dot"></span>Open to AI &amp; backend roles</p>
+<h1>I build <span class="grad">AI systems</span> that run on solid backends.</h1>
 <p class="lead">Hi, I’m Rishu, a final-year computer science student. I work with Python, FastAPI and LLM tooling to turn agent and retrieval ideas into services that hold up in production.</p>
 <div class="cta"><a class="btn primary" href="#work">See my work</a><a class="btn" href="mailto:rajrishu.cs@gmail.com">Email me</a><a class="btn" href="assets/Rishu_Raj_Resume.pdf" download="Rishu_Raj_Resume.pdf">Download resume</a></div>
 </div>
@@ -33,6 +34,7 @@
 <div class="badge"><b>B.Tech CSE, SRM IST</b>Graduating 2027</div>
 </div>
 </div>
+<div class="stats"><div class="stat"><b>3</b><span>Featured projects</span></div><div class="stat"><b>2</b><span>Internships in 2026</span></div><div class="stat"><b>8.02</b><span>CGPA, B.Tech CSE</span></div><div class="stat"><b>5</b><span>Certifications and courses</span></div></div>
 </main>
 
 <section id="about">
@@ -59,22 +61,22 @@
 </div>
 <p class="flow-note">Conditional routing sends failed reviews back to code generation. State is saved in PostgreSQL, and runs are traced in LangSmith.</p>
 <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangSmith</li><li>Mem0</li><li>PostgreSQL</li><li>Groq LLM</li></ul>
-<!-- Replace # with your repository link -->
-<div class="cta" style="margin-top:24px"><a class="btn primary" href="#project-sdlc">Project details</a><a class="btn" href="#">GitHub</a></div>
+<div class="cta" style="margin-top:24px"><a class="btn primary" href="#project-sdlc">Project details</a><a class="btn" href="https://github.com/rishurajgit/langgraph-sdlc" target="_blank" rel="noopener noreferrer">GitHub</a></div>
 </div>
 
 <div class="grid">
-<article class="proj">
+<article class="proj feature"><div class="pbody">
 <h3>PetOrbit: veterinary management with an AI chatbot</h3>
 <p>A clinic app with a FastAPI and PostgreSQL backend, role-based access for admins, vets and receptionists, and a LangGraph chatbot that calls the live API to answer questions about clinic data. Deployed on Railway.</p>
 <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>LangGraph</li><li>Groq</li><li>Docker</li><li>Railway</li></ul>
-<a class="gh" href="#project-vet">Project details</a><a class="gh" href="https://lnkd.in/d3FceMKS">Live app</a><a class="gh" href="https://lnkd.in/d2tXQUDU">GitHub</a>
-</article>
+<a class="gh" href="#project-vet">Project details</a><a class="gh" href="https://lnkd.in/d3FceMKS" target="_blank" rel="noopener noreferrer">Live app</a><a class="gh" href="https://github.com/rishurajgit/veterinary-patient-management-api" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div><a class="thumbwrap" href="#project-vet"><img src="assets/images/petorbit-ai-assistant.jpg" alt="PetOrbit AI assistant listing registered pets from the live API" loading="lazy"></a></article>
 <article class="proj">
 <h3>RAG document assistant</h3>
 <p>Ask questions about your PDFs. The pipeline extracts text, chunks it, creates Gemini embeddings and retrieves the best passages from ChromaDB to ground each answer.</p>
+<p class="mono-flow">PDF &#8594; chunks &#8594; Gemini embeddings &#8594; ChromaDB &#8594; grounded answer</p>
 <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>Gemini</li><li>ChromaDB</li></ul>
-<a class="gh" href="#project-rag">Project details</a><a class="gh" href="#">GitHub</a>
+<a class="gh" href="#project-rag">Project details</a><a class="gh" href="https://github.com/rishurajgit/multi-format-rag" target="_blank" rel="noopener noreferrer">GitHub</a>
 </article>
 </div>
 </div>
@@ -113,14 +115,7 @@
 <section id="skills">
 <div class="wrap" style="padding:0">
 <h2>Skills</h2>
-<dl class="skills">
-<dt>AI and LLM</dt><dd>Generative AI, RAG, AI agents, LangChain, LangGraph, prompt engineering, LLM APIs</dd>
-<dt>Backend and APIs</dt><dd>FastAPI, REST APIs, Pydantic, JWT authentication</dd>
-<dt>Languages</dt><dd>Python, JavaScript, C++, SQL, OOP</dd>
-<dt>Databases</dt><dd>PostgreSQL, SQLite, ChromaDB, SQLAlchemy</dd>
-<dt>Tools and cloud</dt><dd>Git, GitHub, Docker, Linux, Postman, Railway, Google Cloud Platform</dd>
-<dt>Data analysis</dt><dd>Data processing, cleaning and visualization</dd>
-</dl>
+<div class="skillgrid"><div class="sg"><h3>AI and LLM</h3><ul class="chips"><li>Generative AI</li><li>RAG</li><li>AI agents</li><li>LangChain</li><li>LangGraph</li><li>Prompt engineering</li><li>LLM APIs</li></ul></div><div class="sg"><h3>Backend and APIs</h3><ul class="chips"><li>FastAPI</li><li>REST APIs</li><li>Pydantic</li><li>JWT authentication</li></ul></div><div class="sg"><h3>Languages</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>C++</li><li>SQL</li><li>OOP</li></ul></div><div class="sg"><h3>Databases</h3><ul class="chips"><li>PostgreSQL</li><li>SQLite</li><li>ChromaDB</li><li>SQLAlchemy</li></ul></div><div class="sg"><h3>Tools and cloud</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Docker</li><li>Linux</li><li>Postman</li><li>Railway</li><li>Google Cloud Platform</li></ul></div><div class="sg"><h3>Data analysis</h3><ul class="chips"><li>Data processing</li><li>Data cleaning</li><li>Data visualization</li></ul></div></div>
 </div>
 </section>
 
@@ -134,13 +129,7 @@
 </div>
 <div>
 <h3>Certifications</h3>
-<ul class="cert">
-<li>NPTEL: Natural Language Processing</li>
-<li>HackerRank: Python</li>
-<li>Exploratory Data Analysis (EDA)</li>
-<li>AlgoUniversity: Graph Theory Programming Camp</li>
-<li>AMD AI Academy: AI Agents (in progress)</li>
-</ul>
+<ul class="certs"><li><a href="https://drive.google.com/file/d/1f3Y3XaIk0Ub3jHdu0LR8954KYrwwiyOm/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>NPTEL: Natural Language Processing</span><i>View &#8599;</i></a></li><li><a href="https://drive.google.com/file/d/1gDQeTsBoaJj6x26VdrMUCyqtX13GUu9j/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>HackerRank: Python</span><i>View &#8599;</i></a></li><li><a href="https://drive.google.com/file/d/1uhdZ7a25kkmt4E7HQ_qB_Dh7clrPf-AL/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>Exploratory Data Analysis (EDA)</span><i>View &#8599;</i></a></li><li><a href="https://drive.google.com/file/d/1DKUTzulbf1uZBCTeqvB3wfmlQpXtycos/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><span>AlgoUniversity: Graph Theory Programming Camp</span><i>View &#8599;</i></a></li><li><span class="nolink"><span>AMD AI Academy: AI Agents</span><i>IN PROGRESS</i></span></li></ul>
 </div>
 </div>
 </section>
@@ -152,9 +141,8 @@
 <div class="cta">
 <a class="btn primary" href="mailto:rajrishu.cs@gmail.com">rajrishu.cs@gmail.com</a>
 <a class="btn" href="tel:+918987194243">+91 89871 94243</a>
-<!-- Replace # with your profile links -->
-<a class="btn" href="#">GitHub</a>
-<a class="btn" href="#">LinkedIn</a>
+<a class="btn" href="https://github.com/rishurajgit" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/rishu-raj-548369374/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 <a class="btn" href="assets/Rishu_Raj_Resume.pdf" download="Rishu_Raj_Resume.pdf">Download resume</a>
 </div>
 </div>
@@ -167,7 +155,7 @@
 <p class="lead">A multi-agent AI workflow that automates the steps of the software development life cycle, from reading a requirement to validating the code that comes out.</p>
 <dl class="skills"><dt>What it does</dt><dd>Automates requirements analysis, system design, code generation, code review and security validation using cooperating AI agents.</dd><dt>How it runs</dt><dd>Stateful workflows with conditional routing and human approval checkpoints. PostgreSQL persistence keeps multi-step runs reliable.</dd><dt>How it is observed</dt><dd>Prompt-driven workflow orchestration, with LangSmith tracing to debug and improve how each agent executes.</dd><dt>Service layer</dt><dd>FastAPI exposes the workflow as a backend service.</dd></dl>
 <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangSmith</li><li>Mem0</li><li>PostgreSQL</li><li>Groq LLM</li></ul>
-<div class="cta" style="margin-top:28px"><a class="btn primary" href="#">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
+<div class="cta" style="margin-top:28px"><a class="btn primary" href="https://github.com/rishurajgit/langgraph-sdlc" target="_blank" rel="noopener noreferrer">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
 </article>
 <article class="detail" id="project-vet" hidden>
 <a class="back" href="#work">Back to all work</a>
@@ -175,7 +163,7 @@
 <p class="lead">I wanted more than a frontend: a proper backend, plus an AI layer that can interact with the system. The chatbot is backend-aware, so it uses tools and talks to the API whenever a task needs application data.</p>
 <dl class="skills"><dt>What it does</dt><dd>A clinic workspace for managing pets, owners, visits and appointments, with search, filtering, pagination, sorting and soft deletion.</dd><dt>Who can do what</dt><dd>JWT authentication with role-based access for Admin, Veterinarian and Receptionist accounts. Admins register and review staff from a Users page.</dd><dt>The AI assistant</dt><dd>A chatbot built with FastAPI, LangGraph and Groq. It uses tool calling (ToolNode) to reach the deployed veterinary API over HTTP, so it answers with real clinic data, such as listing every registered pet, instead of only generating text.</dd><dt>Under the hood</dt><dd>Pydantic request validation, SQLAlchemy models on PostgreSQL, Docker containers, and a Railway deployment.</dd></dl>
 <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>JWT</li><li>Pydantic</li><li>Docker</li><li>LangGraph</li><li>Groq</li><li>Tool calling</li><li>Railway</li></ul>
-<div class="cta" style="margin-top:28px"><a class="btn primary" href="https://lnkd.in/d3FceMKS">Open live app</a><a class="btn" href="https://lnkd.in/d2tXQUDU">GitHub</a><a class="btn" href="#work">More projects</a></div>
+<div class="cta" style="margin-top:28px"><a class="btn primary" href="https://lnkd.in/d3FceMKS" target="_blank" rel="noopener noreferrer">Open live app</a><a class="btn" href="https://github.com/rishurajgit/veterinary-patient-management-api" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn" href="#work">More projects</a></div>
 <h2>Screenshots</h2>
 <div class="shots">
 <figure><img src="assets/images/petorbit-ai-assistant.jpg" alt="PetOrbit dashboard with the AI assistant open, listing all registered pets in reply to a request" loading="lazy"><figcaption>The AI assistant answering “Show all pets” with live data from the API</figcaption></figure>
@@ -190,10 +178,10 @@
 <p class="lead">A question-answering system that finds the right passages in your documents and uses them to ground its answers.</p>
 <dl class="skills"><dt>What it does</dt><dd>Answers questions about PDF content through semantic retrieval, returning context-aware responses.</dd><dt>How the data flows</dt><dd>Pipelines extract PDF text, split it into chunks, generate embeddings and store them in ChromaDB for vector search.</dd><dt>How it searches</dt><dd>Gemini embeddings power semantic search, so questions match meaning rather than exact keywords.</dd><dt>Service layer</dt><dd>Python and FastAPI serve the retrieval and answering endpoints.</dd></dl>
 <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>Gemini Embeddings</li><li>RAG</li><li>ChromaDB</li></ul>
-<div class="cta" style="margin-top:28px"><a class="btn primary" href="#">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
+<div class="cta" style="margin-top:28px"><a class="btn primary" href="https://github.com/rishurajgit/multi-format-rag" target="_blank" rel="noopener noreferrer">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
 </article>
 </div>
-<footer><div class="wrap">© 2026 Rishu Raj</div></footer>
+<footer><div class="wrap"><span>© 2026 Rishu Raj</span><span><a href="https://github.com/rishurajgit" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/rishu-raj-548369374/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:rajrishu.cs@gmail.com">Email</a></span></div></footer>
 <script src="js/main.js"></script>
 </body>
 </html>
