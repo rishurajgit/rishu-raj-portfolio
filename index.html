@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div id="site"><div class="wrap">
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
@@ -36,7 +37,8 @@
 </nav>
 </header>
 
-<main id="top">
+<main id="main">
+<span id="top"></span>
 <div class="hero">
 <div>
 <p class="pill"><span class="dot"></span>Open to AI &amp; backend roles</p>
@@ -52,7 +54,6 @@
 </div>
 <div class="stats"><div class="stat"><b>3</b><span>Featured projects</span></div><div class="stat"><b>2</b><span>Internships in 2026</span></div><div class="stat"><b>8.02</b><span>CGPA, B.Tech CSE</span></div><div class="stat"><b>5</b><span>Certifications and courses</span></div></div>
 <div class="marquee" aria-hidden="true"><ul><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangChain</li><li>RAG</li><li>PostgreSQL</li><li>ChromaDB</li><li>Docker</li><li>SQLAlchemy</li><li>Pydantic</li><li>Groq</li><li>Gemini</li><li>Railway</li></ul><ul><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangChain</li><li>RAG</li><li>PostgreSQL</li><li>ChromaDB</li><li>Docker</li><li>SQLAlchemy</li><li>Pydantic</li><li>Groq</li><li>Gemini</li><li>Railway</li></ul></div>
-</main>
 
 <section id="about">
 <div class="wrap about" style="padding:0">
@@ -70,7 +71,7 @@
 <div class="flow-card">
 <h3>LangGraph automated SDLC workflow</h3>
 <p>A multi-agent workflow that takes a requirement and carries it through analysis, design, code, review and security validation, pausing for a human to approve before code is written.</p>
-<div class="flow" role="img" aria-label="Workflow: requirements, system design, human approval, code generation, code review, security check. Failed reviews route back to code generation.">
+<div class="flow" tabindex="0" role="img" aria-label="Workflow: requirements, system design, human approval, code generation, code review, security check. Failed reviews route back to code generation.">
 <span class="node">Requirements</span><span class="link"></span>
 <span class="node">System design</span><span class="link"></span>
 <span class="node gate">Human approval</span><span class="link"></span>
@@ -171,8 +172,9 @@
 </div>
 </div>
 </section>
+</main>
 </div></div>
-<div id="details" class="wrap">
+<main id="details" class="wrap">
 <article class="detail" id="project-sdlc" hidden>
 <a class="back" href="#work">Back to all work</a>
 <h1>LangGraph automated SDLC workflow</h1>
@@ -186,6 +188,12 @@
 <h1>PetOrbit: veterinary management with an AI chatbot</h1>
 <p class="lead">I wanted more than a frontend: a proper backend, plus an AI layer that can interact with the system. The chatbot is backend-aware, so it uses tools and talks to the API whenever a task needs application data.</p>
 <dl class="skills"><dt>What it does</dt><dd>A clinic workspace for managing pets, owners, visits and appointments, with search, filtering, pagination, sorting and soft deletion.</dd><dt>Who can do what</dt><dd>JWT authentication with role-based access for Admin, Veterinarian and Receptionist accounts. Admins register and review staff from a Users page.</dd><dt>The AI assistant</dt><dd>A chatbot built with FastAPI, LangGraph and Groq. It uses tool calling (ToolNode) to reach the deployed veterinary API over HTTP, so it answers with real clinic data, such as listing every registered pet, instead of only generating text.</dd><dt>Under the hood</dt><dd>Pydantic request validation, SQLAlchemy models on PostgreSQL, Docker containers, and a Railway deployment.</dd></dl>
+<h2>Architecture</h2>
+<div class="arch">
+<div class="lane"><p>Application requests</p><ol><li><b>Web app</b><span>Admin, vet, receptionist</span></li><li><b>FastAPI API</b><span>JWT, roles, Pydantic</span></li><li><b>SQLAlchemy</b><span>Data models</span></li><li><b>PostgreSQL</b><span>Clinic data</span></li></ol></div>
+<div class="lane"><p>AI assistant</p><ol><li><b>Chat message</b><span>From the dashboard</span></li><li><b>LangGraph agent</b><span>Served by FastAPI, Groq LLM</span></li><li><b>ToolNode</b><span>Calls tools over HTTP</span></li><li><b>FastAPI API</b><span>Returns live data</span></li></ol></div>
+<p class="arch-note">The assistant gets clinic data through the deployed API.</p>
+</div>
 <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>JWT</li><li>Pydantic</li><li>Docker</li><li>LangGraph</li><li>Groq</li><li>Tool calling</li><li>Railway</li></ul>
 <div class="cta" style="margin-top:28px"><a class="btn primary" href="https://lnkd.in/d3FceMKS" target="_blank" rel="noopener noreferrer">Open live app</a><a class="btn" href="https://github.com/rishurajgit/veterinary-patient-management-api" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn" href="#work">More projects</a></div>
 <h2>Screenshots</h2>
@@ -201,10 +209,16 @@
 <h1>RAG-based document assistant</h1>
 <p class="lead">A question-answering system that finds the right passages in your documents and uses them to ground its answers.</p>
 <dl class="skills"><dt>What it does</dt><dd>Answers questions about PDF content through semantic retrieval, returning context-aware responses.</dd><dt>How the data flows</dt><dd>Pipelines extract PDF text, split it into chunks, generate embeddings and store them in ChromaDB for vector search.</dd><dt>How it searches</dt><dd>Gemini embeddings power semantic search, so questions match meaning rather than exact keywords.</dd><dt>Service layer</dt><dd>Python and FastAPI serve the retrieval and answering endpoints.</dd></dl>
+<h2>Architecture</h2>
+<div class="arch">
+<div class="lane"><p>Indexing a document</p><ol><li><b>PDF</b><span>Source file</span></li><li><b>Extract and chunk</b><span>Split the text</span></li><li><b>Gemini</b><span>Embeddings</span></li><li><b>ChromaDB</b><span>Vector store</span></li></ol></div>
+<div class="lane"><p>Answering a question</p><ol><li><b>Question</b><span>From the user</span></li><li><b>Gemini</b><span>Embeddings</span></li><li><b>ChromaDB</b><span>Finds best passages</span></li><li><b>Grounded answer</b><span>Based on those passages</span></li></ol></div>
+<p class="arch-note">Both paths are served through Python and FastAPI.</p>
+</div>
 <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>Gemini Embeddings</li><li>RAG</li><li>ChromaDB</li></ul>
 <div class="cta" style="margin-top:28px"><a class="btn primary" href="https://github.com/rishurajgit/multi-format-rag" target="_blank" rel="noopener noreferrer">View on GitHub</a><a class="btn" href="#work">More projects</a></div>
 </article>
-</div>
+</main>
 <footer><div class="wrap"><span>© 2026 Rishu Raj</span><span><a href="https://github.com/rishurajgit" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/rishu-raj-cs/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:rajrishu.cs@gmail.com">Email</a></span></div></footer>
 <script src="js/main.js"></script>
 </body>
